@@ -12,6 +12,6 @@ Saudi Arabia
 0966544700776
 
 # Social Media
-[Public Webpage](https://peterrautek.github.io/MakerSpace/)
-[Facebook Page](https://www.facebook.com/MakerSpaceSDG/)
-[Mailing List Subscription Page](http://facebook.us13.list-manage.com/subscribe?u=e4c161b70aea7a53d9c9c1c54&id=a21fb611fb)
+* [Public Webpage](https://peterrautek.github.io/MakerSpace/)
+* [Facebook Page](https://www.facebook.com/MakerSpaceSDG/)
+* [Mailing List Subscription Page](http://facebook.us13.list-manage.com/subscribe?u=e4c161b70aea7a53d9c9c1c54&id=a21fb611fb)
