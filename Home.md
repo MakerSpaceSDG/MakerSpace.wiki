@@ -1,4 +1,4 @@
-Welcome to the MakerSpace wiki!
+# Welcome to the MakerSpace wiki!
 
 We are creating a collaborative space and thereby lots of facts and knowledge about assets, procedures, people and the space itself! 
 
