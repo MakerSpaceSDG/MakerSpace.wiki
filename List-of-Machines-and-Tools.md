@@ -4,11 +4,12 @@ Digital Fabrication:
 * Silhouette Cameo 3 plotter/cutter
 
 Tools:
+* Singer Heavy Duty Sewing Machines 4423
 * Drill Cordless Bosch Blue
 * Dremel 3200
-* Proxxon Mini Mill
-* Reciprocating Saw Bosch
+* Proxxon Mini Mill MF70
+* Jigsaw Bosch GST 159 CE
 * Bosch Electric Screwdrivers
-* Ersa Soldering Stations
+* Ersa i-Con pico PLUS 80W Soldering Stations
 
 
